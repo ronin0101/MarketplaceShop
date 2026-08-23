@@ -1,0 +1,32 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "KRAM — магазин техники и дома";
+}
+
+<main class="marketplace">
+    <section class="market-topline"><div class="container market-topline__inner"><span>Доставка по Украине от 1 дня</span><a href="#catalog">Акции недели <b>→</b></a></div></section>
+    <div class="container">
+        <section class="hero-banner">
+            <div class="hero-banner__copy"><p class="tag">Большая распродажа</p><h1>Техника,<br><em>которая радует.</em></h1><p>Скидки до 40% на гаджеты для дома, работы и отдыха.</p><a class="hero-button" href="#catalog">Смотреть товары <span>→</span></a></div>
+            <div class="hero-banner__art"><div class="hero-circle"></div><div class="headphones"><i></i><b></b></div><span class="hero-sticker">NEW<br>DROP</span></div>
+        </section>
+
+        <section class="category-row" aria-label="Категории товаров">
+            <a class="category category--active" href="#catalog"><span>▦</span>Все товары</a><a class="category" href="#catalog" data-category-link="electronics"><span>⌁</span>Электроника</a><a class="category" href="#catalog" data-category-link="home"><span>⌂</span>Для дома</a><a class="category" href="#catalog" data-category-link="accessories"><span>◌</span>Аксессуары</a><a class="category" href="#catalog" data-category-link="sport"><span>↗</span>Спорт</a>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="catalog-head"><div><p class="section-kicker">Рекомендуем</p><h2>Популярные товары</h2></div><div class="catalog-tools"><label class="search-mini"><span>⌕</span><input type="search" placeholder="Найти товар" data-search aria-label="Поиск товаров"></label><select data-sort aria-label="Сортировка товаров"><option value="popular">Сначала популярные</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option></select></div></div>
+            <div class="product-grid" data-products>
+                <article class="product-card" data-category="electronics" data-name="Наушники Soundcore Q45" data-price="4299" data-popular="1"><div class="product-image product-image--violet"><span class="discount">−20%</span><button class="heart" type="button" aria-label="Добавить в избранное">♡</button><div class="product-object headphones-object"><i></i><b></b></div></div><div class="product-meta"><div><h3>Наушники Soundcore Q45</h3><p>Беспроводные · шумоподавление</p><div class="rating">★★★★★ <small>4.9</small></div></div><strong>4 299 ₴</strong></div><button class="add-to-cart" type="button">В корзину <span>+</span></button></article>
+                <article class="product-card" data-category="home" data-name="Кофемашина DeLonghi" data-price="8999" data-popular="2"><div class="product-image product-image--cream"><span class="discount discount--new">Хит</span><button class="heart" type="button" aria-label="Добавить в избранное">♡</button><div class="product-object coffee-machine"><i></i><b></b></div></div><div class="product-meta"><div><h3>Кофемашина DeLonghi</h3><p>Автоматическая · 1450 Вт</p><div class="rating">★★★★★ <small>4.8</small></div></div><strong>8 999 ₴</strong></div><button class="add-to-cart" type="button">В корзину <span>+</span></button></article>
+                <article class="product-card" data-category="electronics" data-name="Смартфон Pixel 9a" data-price="18999" data-popular="3"><div class="product-image product-image--mint"><span class="discount">−10%</span><button class="heart" type="button" aria-label="Добавить в избранное">♡</button><div class="product-object phone"><i></i><b></b></div></div><div class="product-meta"><div><h3>Смартфон Pixel 9a</h3><p>128 ГБ · 6.1″ · 5G</p><div class="rating">★★★★★ <small>5.0</small></div></div><strong>18 999 ₴</strong></div><button class="add-to-cart" type="button">В корзину <span>+</span></button></article>
+                <article class="product-card" data-category="accessories" data-name="Умные часы Amazfit" data-price="3299" data-popular="4"><div class="product-image product-image--orange"><button class="heart" type="button" aria-label="Добавить в избранное">♡</button><div class="product-object watch"><i></i><b></b></div></div><div class="product-meta"><div><h3>Умные часы Amazfit</h3><p>AMOLED · GPS · 14 дней</p><div class="rating">★★★★★ <small>4.7</small></div></div><strong>3 299 ₴</strong></div><button class="add-to-cart" type="button">В корзину <span>+</span></button></article>
+            </div>
+            <p class="no-results" data-no-results>Ничего не найдено. Попробуйте другой запрос.</p>
+        </section>
+    </div>
+
+    <aside class="cart-drawer" data-cart aria-hidden="true"><div class="cart-drawer__head"><div><span class="section-kicker">Ваш заказ</span><h2>Корзина <sup data-cart-count>0</sup></h2></div><button class="close-cart" type="button" data-close-cart aria-label="Закрыть корзину">×</button></div><div class="cart-items" data-cart-items><p class="cart-empty">Добавьте товары, чтобы начать.</p></div><div class="cart-total"><div><span>Итого</span><strong data-cart-total>0 ₴</strong></div><button type="button" class="checkout">Перейти к оформлению <span>→</span></button></div></aside><div class="cart-overlay" data-close-cart></div>
+</main>
